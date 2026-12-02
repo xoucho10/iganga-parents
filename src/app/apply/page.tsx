@@ -36,7 +36,7 @@ export default function Contact(){
   const [agree, setAgree] = useState(false)
   const [error, setError] = useState('')
 
-  const whatsappMsg = `Hello IPSS! I want to APPLY for Admission 2026.\n\n` +
+  const whatsappMsg = `Hello IPSS! I want to APPLY for Admission 2027.\n\n` +
   `--- STUDENT ---\n` +
   `Full Name: ${studentName}\n` +
   `Date of Birth: ${dob}\n` +
@@ -92,8 +92,8 @@ export default function Contact(){
         <FadeIn>
           <div className='max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8 items-center'>
             <div>
-              <span className='inline-flex bg-white text-[#D28BB6] px-3 py-1.5 rounded-full text-[11px] font-black'>ADMISSION 2026 • S1 - S6 OPEN</span>
-              <h1 className='font-black text-4xl md:text-5xl mt-4 leading-[0.95]'>Apply<br/>S1 - S6 2026</h1>
+              <span className='inline-flex bg-white text-[#D28BB6] px-3 py-1.5 rounded-full text-[11px] font-black'>ADMISSION 2027 • S1 - S6 OPEN</span>
+              <h1 className='font-black text-4xl md:text-5xl mt-4 leading-[0.95]'>Apply<br/>S1 - S6 2027</h1>
               <p className='text-white/85 text-[14px] mt-3 leading-relaxed'>Fill this form - it opens WhatsApp with everything pre-filled. No papers lost, no long queue. Interviews Monday to Saturday.</p>
               <div className='mt-5 space-y-2 text-[13px]'>
                 <p>📍 Iganga Town, Jinja Road - 1.5km from Town Centre</p>
@@ -139,7 +139,7 @@ export default function Contact(){
 
             {/* RIGHT - FORM - exactly as before, no wrapper inside */}
             <div className='lg:col-span-2 bg-white border rounded-3xl p-6 shadow-lg'>
-              <p className='font-black text-[18px]'>Application Form 2026</p>
+              <p className='font-black text-[18px]'>Application Form 2027</p>
               <p className='text-[12px] text-gray-500 mt-1'>Fields marked * are required. Your info is only used for admission.</p>
 
               {error && <p className='mt-4 bg-red-50 border border-red-200 text-red-700 text-[12px] p-3 rounded-xl font-bold'>{error}</p>}

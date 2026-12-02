@@ -29,14 +29,14 @@ export default function Boarding(){
           {/* FEES - NO FAKE NUMBERS */}
           <PopIn delay={0.2}>
             <div id='fees' className='bg-white text-gray-800 rounded-3xl p-6 shadow-xl'>
-              <p className='font-black text-[#D28BB6] text-[16px]'>Boarding Fees 2026</p>
+              <p className='font-black text-[#D28BB6] text-[16px]'>Boarding Fees 2027</p>
               <p className='text-[12px] text-gray-500 mt-1'>Fees depend on class (S1-S6) and Day / Boarding. Contact us for the exact current fees structure.</p>
               <div className='mt-4 grid grid-cols-2 gap-3'>
                 <div className='bg-[#D28BB6]/10 rounded-2xl p-4 text-center'><p className='text-[10px] text-gray-500'>BOARDING</p><p className='font-black text-[16px] mt-1'>Contact Us</p><p className='text-[10px] text-gray-500'>Meals + Dorm + Prep</p></div>
                 <div className='border rounded-2xl p-4 text-center'><p className='text-[10px] text-gray-500'>DAY SCHOLAR</p><p className='font-black text-[16px] mt-1'>Contact Us</p><p className='text-[10px] text-gray-500'>Lunch + Labs + Library</p></div>
               </div>
               <div className='mt-3 text-[11px] bg-[#D28BB6]/10 border border-[#D28BB6]/20 p-3 rounded-xl'>Boarding fees typically include: Tuition, meals, dorm, prep supervision, labs, library, sports, medical first aid. Uniform & books separate. Ask us about payment plans & bursaries.</div>
-              <Link href='/apply' className='mt-4 block text-center bg-[#D28BB6] text-white py-3 rounded-full font-bold text-[12px]'>Get 2026 Fees On WhatsApp →</Link>
+              <Link href='/apply' className='mt-4 block text-center bg-[#D28BB6] text-white py-3 rounded-full font-bold text-[12px]'>Get 2027 Fees On WhatsApp →</Link>
             </div>
           </PopIn>
         </div>
