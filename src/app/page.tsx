@@ -30,12 +30,12 @@ const GALLERY = [
 // boarding.jpg = Clean Empty Dorm
 const NEWS = [
   {
-    id: "admission-2026",
+    id: "admission-2027",
     tag: "Admission",
     date: "Nov 18, 2026",
-    title: "Admission 2026 Open - S1 to S6, Day & Boarding",
+    title: "Admission 2027 Open - S1 to S6, Day & Boarding",
     desc: "Interviews Monday to Saturday. Come with PLE / UCE result slip and passport photos. Flexible payment plans available.",
-    body: "Admission for 2026 is now open for S1 to S6, Day & Boarding. Interviews are Monday to Saturday, 8am - 4pm. Come with your PLE / UCE result slip and 2 passport photos. We have flexible payment plans - talk to us on WhatsApp or visit the school office in Iganga Town, 1.5km from Town Centre along Jinja Road.",
+    body: "Admission for 2027 is now open for S1 to S6, Day & Boarding. Interviews are Monday to Saturday, 8am - 4pm. Come with your PLE / UCE result slip and 2 passport photos. We have flexible payment plans - talk to us on WhatsApp or visit the school office in Iganga Town, 1.5km from Town Centre along Jinja Road.",
     img: "/admission.jpg",
     isNew: true,
   },
@@ -64,8 +64,8 @@ const NEWS = [
     tag: "School Life",
     date: "Oct 15, 2026",
     title: "Boarding Life: Safe, Disciplined & Caring",
-    desc: "Separate dorms, resident matron & warden, balanced diet, supervised prep and daily games. Boarding places available for 2026.",
-    body: "Boarding at IPSS is safe, disciplined and caring. Separate boys & girls dorms, caring matrons, balanced meals, school clinic, clean water, supervised evening prep and daily games. Boarding places are available for 2026 - apply early.",
+    desc: "Separate dorms, resident matron & warden, balanced diet, supervised prep and daily games. Boarding places available for 2027.",
+    body: "Boarding at IPSS is safe, disciplined and caring. Separate boys & girls dorms, caring matrons, balanced meals, school clinic, clean water, supervised evening prep and daily games. Boarding places are available for 2027 - apply early.",
     img: "/boarding.jpg",
     isNew: false,
   },
@@ -102,7 +102,7 @@ export default function Home(){
             <p className='mt-4 text-white font-bold text-[14px] tracking-wide'>“Quality Education Is Our Tradition”</p>
             <p className='mt-3 text-white/90 text-[15px] md:text-lg max-w-xl leading-relaxed'>A private, mixed, day & boarding school in the heart of Iganga Municipality. From only 5 students in 1999 to one of Busoga’s most trusted schools - S1 to S6, O & A Level.</p>
             <div className='mt-7 flex flex-wrap gap-3'>
-              <Link href='/apply' className='bg-white text-[#D28BB6] px-8 py-3.5 rounded-full font-black text-[13px] hover:scale-105 transition'>Apply S1-S6 Now - 2026</Link>
+              <Link href='/apply' className='bg-white text-[#D28BB6] px-8 py-3.5 rounded-full font-black text-[13px] hover:scale-105 transition'>Apply S1-S6 Now - 2027</Link>
               <a href='#about' className='bg-[#D28BB6] text-white px-8 py-3.5 rounded-full font-bold text-[13px]'>Our Story →</a>
             </div>
             <div className='mt-7 flex flex-wrap gap-2 text-[11px] font-bold'>
@@ -159,7 +159,7 @@ export default function Home(){
 
         <div className='mt-5 bg-[#D28BB6] text-white rounded-full px-5 py-3 flex gap-3 items-center overflow-hidden'>
           <span className='bg-white text-[#D28BB6] text-[10px] px-2.5 py-1 rounded-full font-black shrink-0'>LIVE</span>
-          <p className='text-[12px] font-bold truncate'>Admission 2026 Open • S1-S6 Day & Boarding • Interviews Mon-Sat • Visit Us In Iganga Town</p>
+          <p className='text-[12px] font-bold truncate'>Admission 2027 Open • S1-S6 Day & Boarding • Interviews Mon-Sat • Visit Us In Iganga Town</p>
         </div>
       </section>
 
@@ -282,7 +282,7 @@ export default function Home(){
       {/* ADMISSION */}
       <section className='bg-[#D28BB6] text-white'>
         <div className='max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8 items-center'>
-          <FadeIn><div><h3 className='font-black text-3xl'>Admission 2026 - S1 to S6 Open</h3><p className='text-[13px] opacity-80 mt-2 leading-relaxed'>Interviews Monday to Saturday. Come with PLE / UCE result slip and passport photos. Talk to us about flexible payment plans.</p><div className='mt-5 flex gap-3 flex-wrap'><Link href='/apply' className='bg-white text-[#D28BB6] px-6 py-3 rounded-full font-black text-[12px]'>Apply via WhatsApp</Link><Link href='/boarding' className='bg-white/10 border border-white/20 px-6 py-3 rounded-full font-bold text-[12px]'>Boarding Info</Link></div></div></FadeIn>
+          <FadeIn><div><h3 className='font-black text-3xl'>Admission 2027 - S1 to S6 Open</h3><p className='text-[13px] opacity-80 mt-2 leading-relaxed'>Interviews Monday to Saturday. Come with PLE / UCE result slip and passport photos. Talk to us about flexible payment plans.</p><div className='mt-5 flex gap-3 flex-wrap'><Link href='/apply' className='bg-white text-[#D28BB6] px-6 py-3 rounded-full font-black text-[12px]'>Apply via WhatsApp</Link><Link href='/boarding' className='bg-white/10 border border-white/20 px-6 py-3 rounded-full font-bold text-[12px]'>Boarding Info</Link></div></div></FadeIn>
           <FadeIn delay={0.2}><div className='bg-white text-black rounded-3xl p-5 grid grid-cols-2 gap-3 text-[12px]'>
             <div className='bg-[#D28BB6]/10 p-3 rounded-xl'><div className='font-bold'>S1 - S2</div><div className='text-[11px] text-gray-500 mt-1'>Day & Boarding available</div></div>
             <div className='bg-[#D28BB6]/10 p-3 rounded-xl'><div className='font-bold'>S3 - S4 UCE</div><div className='text-[11px] text-gray-500 mt-1'>UNEB centre</div></div>
