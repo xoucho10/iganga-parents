@@ -47,7 +47,7 @@ export default function Gallery(){
       <Navbar/>
 
       {/* HERO */}
-      <section className='bg-[#7C3AED] text-white'>
+      <section className='bg-[#D28BB6] text-white'>
         <div className='max-w-7xl mx-auto px-6 py-12'>
           <FadeIn>
             <Float><div className='inline-flex bg-white/15 border border-white/20 px-3 py-1.5 rounded-full text-[10px] font-bold tracking-widest w-fit'>LIFE AT IPSS • SINCE 1999</div></Float>
@@ -56,7 +56,7 @@ export default function Gallery(){
           </FadeIn>
           <Stagger className='mt-4 flex gap-2 flex-wrap'>
             {cats.map(c=>(
-              <StaggerItem key={c}><button onClick={()=>setCat(c)} className={cat===c ? "bg-[#FDE047] text-black px-4 py-2 rounded-full text-[11px] font-bold" : "bg-white/15 border border-white/20 text-white px-4 py-2 rounded-full text-[11px] font-bold hover:bg-white/25"}>{c} {c!=="All" && <span className='opacity-70'>({items.filter(i=>i.cat===c).length})</span>}</button></StaggerItem>
+              <StaggerItem key={c}><button onClick={()=>setCat(c)} className={cat===c ? "bg-white text-[#D28BB6] px-4 py-2 rounded-full text-[11px] font-bold" : "bg-white/15 border border-white/20 text-white px-4 py-2 rounded-full text-[11px] font-bold hover:bg-white/25"}>{c} {c!=="All" && <span className='opacity-70'>({items.filter(i=>i.cat===c).length})</span>}</button></StaggerItem>
             ))}
           </Stagger>
         </div>
@@ -64,14 +64,14 @@ export default function Gallery(){
 
       {/* GRID - RE-ANIMATES ON FILTER CHANGE */}
       <section className='max-w-7xl mx-auto px-6 py-10'>
-        <FadeIn><div className='flex justify-between items-center'><h3 className='font-black text-[#7C3AED] text-[16px]'>{filtered.length} Photos - {cat}</h3><p className='text-[11px] text-gray-400'>Tap a photo to enlarge</p></div></FadeIn>
+        <FadeIn><div className='flex justify-between items-center'><h3 className='font-black text-[#D28BB6] text-[16px]'>{filtered.length} Photos - {cat}</h3><p className='text-[11px] text-gray-400'>Tap a photo to enlarge</p></div></FadeIn>
         <Stagger key={cat} className='mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4'>
           {filtered.map((it,i)=>(
             <StaggerItem key={i}>
               <button onClick={()=>setSelected(it)} className='bg-white border rounded-2xl overflow-hidden text-left hover:shadow-xl hover:-translate-y-1 transition group w-full'>
                 <div className='h-44 relative overflow-hidden'>
                   <img src={it.img} alt={it.title} className='w-full h-full object-cover group-hover:scale-105 transition duration-500' />
-                  <div className='absolute top-2 left-2 bg-[#7C3AED] text-white text-[9px] px-2 py-1 rounded-full font-bold'>{it.cat}</div>
+                  <div className='absolute top-2 left-2 bg-[#D28BB6] text-white text-[9px] px-2 py-1 rounded-full font-bold'>{it.cat}</div>
                   <div className='absolute bottom-2 right-2 bg-black/70 text-white text-[9px] px-2 py-1 rounded-full'>{it.year}</div>
                   <div className='absolute inset-0 bg-black/0 group-hover:bg-black/20 transition flex items-center justify-center'><span className='opacity-0 group-hover:opacity-100 bg-white text-black px-3 py-1.5 rounded-full text-[11px] font-bold'>View →</span></div>
                 </div>
@@ -89,8 +89,8 @@ export default function Gallery(){
             <div className='bg-white rounded-3xl overflow-hidden max-w-3xl w-full' onClick={e=>e.stopPropagation()}>
               <img src={selected.img} alt={selected.title} className='w-full h-[300px] md:h-[420px] object-cover' />
               <div className='p-5'>
-                <div className='flex justify-between items-start'><div><p className='text-[11px] font-bold text-[#7C3AED]'>{selected.cat} • {selected.year}</p><p className='font-black text-[18px] mt-1'>{selected.title}</p><p className='text-[13px] text-gray-600 mt-1'>{selected.desc}</p></div><button onClick={()=>setSelected(null)} className='bg-gray-100 w-9 h-9 rounded-full font-bold shrink-0'>✕</button></div>
-                <div className='mt-4 flex gap-2'><Link href='/apply' className='bg-[#7C3AED] text-white px-5 py-2.5 rounded-full text-[12px] font-bold'>Join IPSS →</Link><button onClick={()=>setSelected(null)} className='bg-gray-100 px-5 py-2.5 rounded-full text-[12px] font-bold'>Close</button></div>
+                <div className='flex justify-between items-start'><div><p className='text-[11px] font-bold text-[#D28BB6]'>{selected.cat} • {selected.year}</p><p className='font-black text-[18px] mt-1'>{selected.title}</p><p className='text-[13px] text-gray-600 mt-1'>{selected.desc}</p></div><button onClick={()=>setSelected(null)} className='bg-gray-100 w-9 h-9 rounded-full font-bold shrink-0'>✕</button></div>
+                <div className='mt-4 flex gap-2'><Link href='/apply' className='bg-[#D28BB6] text-white px-5 py-2.5 rounded-full text-[12px] font-bold'>Join IPSS →</Link><button onClick={()=>setSelected(null)} className='bg-gray-100 px-5 py-2.5 rounded-full text-[12px] font-bold'>Close</button></div>
               </div>
             </div>
           </PopIn>
@@ -100,15 +100,15 @@ export default function Gallery(){
       {/* VIDEO */}
       <section className='bg-gray-50 border-y'>
         <div className='max-w-7xl mx-auto px-6 py-12'>
-          <FadeIn><h2 className='font-black text-2xl text-[#7C3AED]'>Video - Life At IPSS</h2><p className='text-[13px] text-gray-500 mt-1'>Replace this with your real school video (YouTube link) when you have it.</p></FadeIn>
+          <FadeIn><h2 className='font-black text-2xl text-[#D28BB6]'>Video - Life At IPSS</h2><p className='text-[13px] text-gray-500 mt-1'>Replace this with your real school video (YouTube link) when you have it.</p></FadeIn>
           <Stagger className='mt-6 grid md:grid-cols-2 gap-4'>
             <StaggerItem><div className='bg-black rounded-3xl aspect-video flex flex-col items-center justify-center text-white p-6 text-center h-full'>
               <p className='text-4xl'>▶</p><p className='font-bold mt-2'>IPSS School Tour</p><p className='text-[12px] text-white/60 mt-1'>Campus, classrooms, dorms, sports - coming soon</p>
-              <Link href='/contact' className='mt-4 inline-block bg-[#FDE047] text-black px-5 py-2 rounded-full text-[11px] font-bold'>Book A Visit Instead →</Link>
+              <Link href='/contact' className='mt-4 inline-block bg-white text-[#D28BB6] px-5 py-2 rounded-full text-[11px] font-bold'>Book A Visit Instead →</Link>
             </div></StaggerItem>
             <StaggerItem><div className='bg-black rounded-3xl aspect-video flex flex-col items-center justify-center text-white p-6 text-center h-full'>
               <p className='text-4xl'>🎭</p><p className='font-bold mt-2'>MDD & Sports Highlights</p><p className='text-[12px] text-white/60 mt-1'>Football, netball, MDD - highlights coming soon</p>
-              <Link href='/contact' className='mt-4 inline-block bg-white text-black px-5 py-2 rounded-full text-[11px] font-bold'>Send Us Your Video</Link>
+              <Link href='/contact' className='mt-4 inline-block bg-white text-[#D28BB6] px-5 py-2 rounded-full text-[11px] font-bold'>Send Us Your Video</Link>
             </div></StaggerItem>
           </Stagger>
         </div>
@@ -117,9 +117,9 @@ export default function Gallery(){
       {/* SEND PHOTOS */}
       <section className='max-w-7xl mx-auto px-6 py-12'>
         <FadeIn>
-          <div className='bg-[#7C3AED] text-white rounded-3xl p-6 md:p-8 grid md:grid-cols-2 gap-6 items-center'>
+          <div className='bg-[#D28BB6] text-white rounded-3xl p-6 md:p-8 grid md:grid-cols-2 gap-6 items-center'>
             <div><h3 className='font-black text-2xl'>Are You An IPSS Student, Parent Or Alumnus?</h3><p className='text-[13px] text-white/80 mt-2 leading-relaxed'>Send us your real photos - football team, MDD, Speech Day, S6 leavers, boarding life. We will add them here with your name & year.</p></div>
-            <div className='flex flex-wrap gap-3 md:justify-end'><Link href='/contact' className='bg-[#FDE047] text-black px-6 py-3 rounded-full font-black text-[12px]'>Send Photos →</Link><Link href='/alumni' className='bg-white/15 border border-white/20 px-6 py-3 rounded-full font-bold text-[12px]'>Alumni Page</Link></div>
+            <div className='flex flex-wrap gap-3 md:justify-end'><Link href='/contact' className='bg-white text-[#D28BB6] px-6 py-3 rounded-full font-black text-[12px]'>Send Photos →</Link><Link href='/alumni' className='bg-white/15 border border-white/20 px-6 py-3 rounded-full font-bold text-[12px]'>Alumni Page</Link></div>
           </div>
         </FadeIn>
         <FadeIn><div className='text-center mt-8'><Link href='/' className='inline-block bg-gray-100 px-8 py-3.5 rounded-full font-bold text-[13px]'>Back to Home</Link></div></FadeIn>

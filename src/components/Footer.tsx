@@ -4,7 +4,7 @@ import { getContent } from '@/data/siteContent'
 export default function Footer(){
   const c = getContent()
   return (
-    <footer className='bg-[#1A0A2E] text-white'>
+    <footer className='bg-[#0A2F7A] text-white'>
       <div className='max-w-7xl mx-auto px-6 py-10 grid md:grid-cols-4 gap-8'>
         <div>
           <div className='flex items-center gap-3'>
@@ -19,37 +19,37 @@ export default function Footer(){
         </div>
 
         <div>
-          <div className='font-bold text-[12px] text-[#FFEB3B]'>Quick Links</div>
+          <div className='font-bold text-[12px] text-[#D28BB6]'>Quick Links</div>
           <div className='mt-3 space-y-2 text-[11px] opacity-80 flex flex-col'>
-            <Link href='/about' className='hover:text-[#FFEB3B]'>About + Founder</Link>
+            <Link href='/about' className='hover:text-[#D28BB6]'>About + Founder</Link>
             <details className='group'>
-              <summary className='cursor-pointer hover:text-[#FFEB3B] list-none flex items-center justify-between'>
+              <summary className='cursor-pointer hover:text-[#D28BB6] list-none flex items-center justify-between'>
                 <span>Academics - O & A Level</span>
                 <span className='group-open:rotate-180 transition-transform'>▾</span>
               </summary>
               <div className='ml-3 mt-2 space-y-2 border-l border-white/20 pl-3 flex flex-col'>
-                <Link href='/o-level' className='hover:text-[#FFEB3B]'>📘 O Level (S1 - S4)</Link>
-                <Link href='/a-level' className='hover:text-[#FFEB3B]'>📗 A Level (S5 - S6)</Link>
+                <Link href='/o-level' className='hover:text-[#D28BB6]'>📘 O Level (S1 - S4)</Link>
+                <Link href='/a-level' className='hover:text-[#D28BB6]'>📗 A Level (S5 - S6)</Link>
               </div>
             </details>
-            <Link href='/boarding' className='hover:text-[#FFEB3B]'>Boarding Life</Link>
-            <Link href='/gallery' className='hover:text-[#FFEB3B]'>Gallery</Link>
-            <Link href='/alumni' className='hover:text-[#FFEB3B]'>Alumni</Link>
+            <Link href='/boarding' className='hover:text-[#D28BB6]'>Boarding Life</Link>
+            <Link href='/gallery' className='hover:text-[#D28BB6]'>Gallery</Link>
+            <Link href='/alumni' className='hover:text-[#D28BB6]'>Alumni</Link>
           </div>
         </div>
 
         <div>
-          <div className='font-bold text-[12px] text-[#FFEB3B]'>Parents & Children</div>
+          <div className='font-bold text-[12px] text-[#D28BB6]'>Parents & Children</div>
           <div className='mt-3 space-y-2 text-[11px] opacity-80 flex flex-col'>
-            <Link href='/apply' className='hover:text-[#FFEB3B]'>Apply Now - S1 to S6</Link>
-            <Link href='/academics' className='hover:text-[#FFEB3B]'>Fee Structure 2026</Link>
-            <Link href='/about' className='hover:text-[#FFEB3B]'>Testimonials</Link>
-            <a href={`https://wa.me/${c.whatsapp}`} target='_blank' className='hover:text-[#FFEB3B]'>💬 WhatsApp Us</a>
+            <Link href='/apply' className='hover:text-[#D28BB6]'>Apply Now - S1 to S6</Link>
+            <Link href='/academics' className='hover:text-[#D28BB6]'>Fee Structure 2026</Link>
+            <Link href='/about' className='hover:text-[#D28BB6]'>Testimonials</Link>
+            <a href={`https://wa.me/${c.whatsapp}`} target='_blank' className='hover:text-[#D28BB6]'>💬 WhatsApp Us</a>
           </div>
         </div>
 
         <div>
-          <div className='font-bold text-[12px] text-[#FFEB3B]'>Visit Us</div>
+          <div className='font-bold text-[12px] text-[#D28BB6]'>Visit Us</div>
           <div className='mt-3 text-[11px] opacity-80 leading-relaxed'>
             {c.address || 'Iganga Town, Along Iganga-Jinja Road'}<br/>
             📞 {c.phone || 'Add phone in Cockpit'}<br/>

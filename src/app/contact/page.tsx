@@ -13,16 +13,16 @@ export default function Contact(){
 
   // REPLACE with real school WhatsApp
   const wa = `https://wa.me/256000000000?text=${encodeURIComponent(`Hello IPSS! My name is ${name}. Phone: ${phone}. Topic: ${topic}. Message: ${msg}`)}`
-  const input = 'w-full border rounded-xl px-4 py-3 text-[13px] outline-none focus:border-[#7C3AED]'
+  const input = 'w-full border rounded-xl px-4 py-3 text-[13px] outline-none focus:border-[#D28BB6]'
 
   return (
     <main className='bg-white'>
       <Navbar/>
       {/* HERO - FadeIn wraps whole content, not inside */}
-      <section className='bg-[#7C3AED] text-white'>
+      <section className='bg-[#D28BB6] text-white'>
         <FadeIn>
           <div className='max-w-7xl mx-auto px-6 py-12'>
-            <span className='inline-block bg-[#FDE047] text-black px-3 py-1.5 rounded-full text-[11px] font-black'>CONTACT US</span>
+            <span className='inline-block bg-white text-[#D28BB6] px-3 py-1.5 rounded-full text-[11px] font-black'>CONTACT US</span>
             <h1 className='font-black text-4xl md:text-5xl mt-4'>Talk To Us</h1>
             <p className='text-white/85 text-[14px] mt-2 max-w-xl'>Questions about admission, fees, boarding, visiting? Send us a message - we reply on WhatsApp.</p>
           </div>
@@ -35,9 +35,9 @@ export default function Contact(){
           <div className='grid md:grid-cols-3 gap-6'>
             {/* LEFT - exactly as before */}
             <div className='space-y-4'>
-              <div className='bg-purple-50 rounded-3xl p-5'><p className='font-black'>📍 Address</p><p className='text-[13px] text-gray-600 mt-1'>Iganga Parents Secondary School<br/>Iganga Municipality, Iganga District<br/>Jinja Road, Uganda - 1.5km from Town Centre</p></div>
-              <div className='bg-yellow-50 rounded-3xl p-5'><p className='font-black'>🕐 Office Hours</p><p className='text-[13px] text-gray-600 mt-1'>Mon - Sat: 8:00am - 4:00pm<br/>Interviews & Admissions<br/>Visitation as per school calendar</p></div>
-              <div className='bg-green-50 rounded-3xl p-5'><p className='font-black'>📞 WhatsApp / Phone</p><p className='text-[13px] text-gray-600 mt-1'>Use the form → it opens WhatsApp.<br/>Add real school number in code before going live.</p><Link href='/apply' className='inline-block mt-3 bg-[#7C3AED] text-white px-5 py-2.5 rounded-full text-[12px] font-bold'>Apply Now →</Link></div>
+              <div className='bg-[#D28BB6]/10 rounded-3xl p-5'><p className='font-black'>📍 Address</p><p className='text-[13px] text-gray-600 mt-1'>Iganga Parents Secondary School<br/>Iganga Municipality, Iganga District<br/>Jinja Road, Uganda - 1.5km from Town Centre</p></div>
+              <div className='bg-[#D28BB6]/10 rounded-3xl p-5'><p className='font-black'>🕐 Office Hours</p><p className='text-[13px] text-gray-600 mt-1'>Mon - Sat: 8:00am - 4:00pm<br/>Interviews & Admissions<br/>Visitation as per school calendar</p></div>
+              <div className='bg-[#D28BB6]/10 rounded-3xl p-5'><p className='font-black'>📞 WhatsApp / Phone</p><p className='text-[13px] text-gray-600 mt-1'>Use the form → it opens WhatsApp.<br/>Add real school number in code before going live.</p><Link href='/apply' className='inline-block mt-3 bg-[#D28BB6] text-white px-5 py-2.5 rounded-full text-[12px] font-bold'>Apply Now →</Link></div>
             </div>
 
             {/* RIGHT FORM - exactly as before, no wrapper inside */}
@@ -50,7 +50,7 @@ export default function Contact(){
                 <input placeholder='Student Class (if admission) e.g. S1' className={input} />
                 <textarea value={msg} onChange={e=>setMsg(e.target.value)} placeholder='Your message...' rows={4} className={`${input} md:col-span-2 resize-none`} />
               </div>
-              <PopIn><a href={wa} target='_blank' className='block text-center mt-4 bg-[#25D366] text-white py-3.5 rounded-full font-black text-[13px]'>Send Via WhatsApp →</a></PopIn>
+              <PopIn><a href={wa} target='_blank' className='block text-center mt-4 bg-[#D28BB6] text-white py-3.5 rounded-full font-black text-[13px]'>Send Via WhatsApp →</a></PopIn>
             </div>
           </div>
         </FadeIn>

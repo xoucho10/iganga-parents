@@ -44,10 +44,10 @@ export default function NewsPage(){
   return (
     <main className='bg-white'>
       <Navbar/>
-      <section className='bg-[#7C3AED] text-white'>
+      <section className='bg-[#D28BB6] text-white'>
         <div className='max-w-7xl mx-auto px-6 py-12'>
           <FadeIn>
-            <Float><span className='inline-block bg-[#FDE047] text-black px-3 py-1.5 rounded-full text-[11px] font-black'>📰 IPSS NEWS</span></Float>
+            <Float><span className='inline-block bg-white text-[#D28BB6] px-3 py-1.5 rounded-full text-[11px] font-black'>📰 IPSS NEWS</span></Float>
             <h1 className='font-black text-4xl md:text-5xl mt-4'>All News</h1>
             <p className='text-white/85 text-[14px] mt-2'>Every story from Iganga Parents - in one place. Click any story to read it in full.</p>
           </FadeIn>
@@ -57,7 +57,7 @@ export default function NewsPage(){
       <section className='max-w-7xl mx-auto px-6 py-10'>
         <Stagger className='flex flex-wrap gap-2'>
           {['All','Admission','Academics','Sports','School Life'].map(t => (
-            <StaggerItem key={t}><button onClick={()=>setFilter(t)} className={filter===t ? 'bg-[#7C3AED] text-white px-4 py-2 rounded-full text-[12px] font-bold' : 'bg-white border px-4 py-2 rounded-full text-[12px] font-bold'}>{t}</button></StaggerItem>
+            <StaggerItem key={t}><button onClick={()=>setFilter(t)} className={filter===t ? 'bg-[#D28BB6] text-white px-4 py-2 rounded-full text-[12px] font-bold' : 'bg-white border px-4 py-2 rounded-full text-[12px] font-bold'}>{t}</button></StaggerItem>
           ))}
         </Stagger>
 
@@ -68,13 +68,13 @@ export default function NewsPage(){
                 <div className='relative h-[180px]'>
                   <img src={n.img} className='w-full h-full object-cover' alt={n.title} />
                   <span className='absolute top-3 left-3 bg-white text-black text-[10px] px-2.5 py-1 rounded-full font-bold'>{n.tag}</span>
-                  {n.isNew && <span className='absolute top-3 right-3 bg-red-600 text-white text-[10px] px-2.5 py-1 rounded-full font-black'>NEW</span>}
+                  {n.isNew && <span className='absolute top-3 right-3 bg-[#D28BB6] text-white text-[10px] px-2.5 py-1 rounded-full font-black'>NEW</span>}
                   <span className='absolute bottom-3 left-3 bg-black/70 text-white text-[10px] px-2.5 py-1 rounded-full'>{n.date}</span>
                 </div>
                 <div className='p-4'>
                   <p className='font-black text-[15px] leading-tight'>{n.title}</p>
                   <p className='text-[12px] text-gray-600 mt-2 line-clamp-3'>{n.desc}</p>
-                  <p className='text-[12px] font-bold text-[#7C3AED] mt-3'>Read Full News →</p>
+                  <p className='text-[12px] font-bold text-[#D28BB6] mt-3'>Read Full News →</p>
                 </div>
               </button>
             </StaggerItem>
@@ -89,10 +89,10 @@ export default function NewsPage(){
             <div className='bg-white rounded-3xl max-w-lg w-full overflow-hidden max-h-[90vh] overflow-y-auto' onClick={e=>e.stopPropagation()}>
               <div className='relative h-[220px]'><img src={selected.img} className='w-full h-full object-cover' alt={selected.title} /><button onClick={()=>setSelected(null)} className='absolute top-3 right-3 bg-white w-9 h-9 rounded-full font-bold'>✕</button></div>
               <div className='p-6'>
-                <span className='bg-purple-100 text-[#7C3AED] text-[11px] px-2 py-1 rounded-full font-bold'>{selected.tag} • {selected.date}</span>
+                <span className='bg-[#D28BB6]/10 text-[#D28BB6] text-[11px] px-2 py-1 rounded-full font-bold'>{selected.tag} • {selected.date}</span>
                 <p className='font-black text-[20px] mt-3 leading-tight'>{selected.title}</p>
                 <p className='text-[13px] text-gray-600 mt-3 leading-relaxed'>{selected.body}</p>
-                <div className='mt-5 flex gap-2'><Link href='/apply' className='flex-1 text-center bg-[#FDE047] text-black py-3 rounded-full font-black text-[12px]'>Apply Now →</Link><button onClick={()=>setSelected(null)} className='flex-1 bg-gray-100 py-3 rounded-full font-bold text-[12px]'>Close</button></div>
+                <div className='mt-5 flex gap-2'><Link href='/apply' className='flex-1 text-center bg-[#D28BB6] text-white py-3 rounded-full font-black text-[12px]'>Apply Now →</Link><button onClick={()=>setSelected(null)} className='flex-1 bg-gray-100 py-3 rounded-full font-bold text-[12px]'>Close</button></div>
               </div>
             </div>
           </PopIn>

@@ -80,7 +80,7 @@ export default function Contact(){
     window.open(whatsappLink, '_blank')
   }
 
-  const inputCls = 'w-full border rounded-xl px-4 py-3 text-[13px] outline-none focus:border-[#7C3AED] bg-white'
+  const inputCls = 'w-full border rounded-xl px-4 py-3 text-[13px] outline-none focus:border-[#D28BB6] bg-white'
   const labelCls = 'font-bold text-[12px] block mb-1'
 
   return (
@@ -88,11 +88,11 @@ export default function Contact(){
       <Navbar/>
 
       {/* HERO - FadeIn wraps the WHOLE grid, not inside it */}
-      <section className='bg-[#7C3AED] text-white'>
+      <section className='bg-[#D28BB6] text-white'>
         <FadeIn>
           <div className='max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8 items-center'>
             <div>
-              <span className='inline-flex bg-[#FDE047] text-black px-3 py-1.5 rounded-full text-[11px] font-black'>ADMISSION 2026 • S1 - S6 OPEN</span>
+              <span className='inline-flex bg-white text-[#D28BB6] px-3 py-1.5 rounded-full text-[11px] font-black'>ADMISSION 2026 • S1 - S6 OPEN</span>
               <h1 className='font-black text-4xl md:text-5xl mt-4 leading-[0.95]'>Apply<br/>S1 - S6 2026</h1>
               <p className='text-white/85 text-[14px] mt-3 leading-relaxed'>Fill this form - it opens WhatsApp with everything pre-filled. No papers lost, no long queue. Interviews Monday to Saturday.</p>
               <div className='mt-5 space-y-2 text-[13px]'>
@@ -120,7 +120,7 @@ export default function Contact(){
                 <li>✅ Boarding or Day?</li>
                 <li>✅ Any medical / allergy info - so we can care for your child</li>
               </ul>
-              <p className='text-[12px] bg-yellow-50 border border-yellow-200 rounded-xl p-3 mt-4'>After you send on WhatsApp, the school will reply with: interview date, fees structure & what to bring.</p>
+              <p className='text-[12px] bg-[#D28BB6]/10 border border-[#D28BB6]/20 rounded-xl p-3 mt-4'>After you send on WhatsApp, the school will reply with: interview date, fees structure & what to bring.</p>
             </div>
           </div>
         </FadeIn>
@@ -132,9 +132,9 @@ export default function Contact(){
           <div className='grid lg:grid-cols-3 gap-6'>
             {/* LEFT - STEPS - exactly as before */}
             <div className='space-y-4'>
-              <div className='bg-purple-50 rounded-3xl p-5'><p className='font-black'>How Admission Works</p><ol className='text-[13px] text-gray-600 mt-2 space-y-2'><li><b>1.</b> Fill form & send on WhatsApp</li><li><b>2.</b> School replies with interview date</li><li><b>3.</b> Come for interview with results + photos</li><li><b>4.</b> Get admission letter & fees</li><li><b>5.</b> Report to school - Welcome to IPSS!</li></ol></div>
-              <div className='bg-[#111827] text-white rounded-3xl p-5'><p className='font-black text-[#FDE047]'>Need Help?</p><p className='text-[13px] text-white/80 mt-1'>Stuck on the form? Come to the school office in Iganga Town, or send us a WhatsApp - we will help you fill it.</p><Link href='/about' className='inline-block mt-3 bg-white text-black px-4 py-2 rounded-full text-[12px] font-bold'>About IPSS →</Link></div>
-              <div className='bg-green-50 border border-green-200 rounded-3xl p-5'><p className='font-black'>S5-S6 Combinations</p><p className='text-[12px] text-gray-600 mt-1'>Sciences: PCM, PCB, BCM • Arts: HEG, HEL, HED, BCA & more. If you are not sure, write “Not sure yet” - we will guide you.</p></div>
+              <div className='bg-[#D28BB6]/10 rounded-3xl p-5'><p className='font-black'>How Admission Works</p><ol className='text-[13px] text-gray-600 mt-2 space-y-2'><li><b>1.</b> Fill form & send on WhatsApp</li><li><b>2.</b> School replies with interview date</li><li><b>3.</b> Come for interview with results + photos</li><li><b>4.</b> Get admission letter & fees</li><li><b>5.</b> Report to school - Welcome to IPSS!</li></ol></div>
+              <div className='bg-[#D28BB6] text-white rounded-3xl p-5'><p className='font-black text-white'>Need Help?</p><p className='text-[13px] text-white/80 mt-1'>Stuck on the form? Come to the school office in Iganga Town, or send us a WhatsApp - we will help you fill it.</p><Link href='/about' className='inline-block mt-3 bg-white text-[#D28BB6] px-4 py-2 rounded-full text-[12px] font-bold'>About IPSS →</Link></div>
+              <div className='bg-[#D28BB6]/10 border border-[#D28BB6]/20 rounded-3xl p-5'><p className='font-black'>S5-S6 Combinations</p><p className='text-[12px] text-gray-600 mt-1'>Sciences: PCM, PCB, BCM • Arts: HEG, HEL, HED, BCA & more. If you are not sure, write “Not sure yet” - we will guide you.</p></div>
             </div>
 
             {/* RIGHT - FORM - exactly as before, no wrapper inside */}
@@ -144,7 +144,7 @@ export default function Contact(){
 
               {error && <p className='mt-4 bg-red-50 border border-red-200 text-red-700 text-[12px] p-3 rounded-xl font-bold'>{error}</p>}
 
-              <p className='font-black text-[14px] mt-6 bg-purple-50 px-3 py-2 rounded-xl'>👩‍🎓 1. Student Details</p>
+              <p className='font-black text-[14px] mt-6 bg-[#D28BB6]/10 px-3 py-2 rounded-xl'>👩‍🎓 1. Student Details</p>
               <div className='grid md:grid-cols-2 gap-3 mt-3'>
                 <div><label className={labelCls}>Student Full Name *</label><input value={studentName} onChange={e=>setStudentName(e.target.value)} placeholder='e.g. Aisha Namukasa Balikowa' className={inputCls} /></div>
                 <div><label className={labelCls}>Date of Birth *</label><input type='date' value={dob} onChange={e=>setDob(e.target.value)} className={inputCls} /></div>
@@ -156,20 +156,20 @@ export default function Contact(){
                 <div><label className={labelCls}>Sports / Talent</label><input value={sports} onChange={e=>setSports(e.target.value)} placeholder='e.g. Football, Netball, MDD, Debate' className={inputCls} /></div>
               </div>
 
-              <p className='font-black text-[14px] mt-6 bg-yellow-50 px-3 py-2 rounded-xl'>🏫 2. Previous School & Results</p>
+              <p className='font-black text-[14px] mt-6 bg-[#D28BB6]/10 px-3 py-2 rounded-xl'>🏫 2. Previous School & Results</p>
               <div className='grid md:grid-cols-2 gap-3 mt-3'>
                 <div><label className={labelCls}>Previous School *</label><input value={prevSchool} onChange={e=>setPrevSchool(e.target.value)} placeholder='e.g. Iganga Primary School' className={inputCls} /></div>
                 <div><label className={labelCls}>Last Class Completed</label><input value={lastClass} onChange={e=>setLastClass(e.target.value)} placeholder='e.g. P7, S3, S4' className={inputCls} /></div>
                 <div className='md:col-span-2'><label className={labelCls}>Last Results (PLE / UCE)</label><input value={lastResults} onChange={e=>setLastResults(e.target.value)} placeholder='e.g. PLE Div 2 - 12 aggregates, UCE Div 1, or “Results not yet out”' className={inputCls} /></div>
               </div>
 
-              <p className='font-black text-[14px] mt-6 bg-green-50 px-3 py-2 rounded-xl'>🏠 3. Home / Residence</p>
+              <p className='font-black text-[14px] mt-6 bg-[#D28BB6]/10 px-3 py-2 rounded-xl'>🏠 3. Home / Residence</p>
               <div className='grid md:grid-cols-2 gap-3 mt-3'>
                 <div><label className={labelCls}>District *</label><input value={district} onChange={e=>setDistrict(e.target.value)} placeholder='e.g. Iganga, Jinja, Kamuli' className={inputCls} /></div>
                 <div><label className={labelCls}>Village / Town / Residence</label><input value={village} onChange={e=>setVillage(e.target.value)} placeholder='e.g. Iganga Town, Nakalama' className={inputCls} /></div>
               </div>
 
-              <p className='font-black text-[14px] mt-6 bg-blue-50 px-3 py-2 rounded-xl'>👨‍👩‍👧 4. Parent / Guardian</p>
+              <p className='font-black text-[14px] mt-6 bg-[#D28BB6]/10 px-3 py-2 rounded-xl'>👨‍👩‍👧 4. Parent / Guardian</p>
               <div className='grid md:grid-cols-2 gap-3 mt-3'>
                 <div><label className={labelCls}>Parent / Guardian Full Name *</label><input value={parentName} onChange={e=>setParentName(e.target.value)} placeholder='e.g. Hajji Asuman Mpaata' className={inputCls} /></div>
                 <div><label className={labelCls}>Relationship to Student</label><select value={relationship} onChange={e=>setRelationship(e.target.value)} className={inputCls}><option>Father</option><option>Mother</option><option>Guardian</option><option>Uncle / Aunt</option><option>Other</option></select></div>
@@ -178,7 +178,7 @@ export default function Contact(){
                 <div className='md:col-span-2'><label className={labelCls}>Parent Occupation</label><input value={parentOccupation} onChange={e=>setParentOccupation(e.target.value)} placeholder='e.g. Teacher, Business, Farmer' className={inputCls} /></div>
               </div>
 
-              <p className='font-black text-[14px] mt-6 bg-red-50 px-3 py-2 rounded-xl'>🏥 5. Health & Other Info</p>
+              <p className='font-black text-[14px] mt-6 bg-[#D28BB6]/10 px-3 py-2 rounded-xl'>🏥 5. Health & Other Info</p>
               <div className='grid md:grid-cols-2 gap-3 mt-3'>
                 <div><label className={labelCls}>Medical / Chronic Illness</label><input value={medical} onChange={e=>setMedical(e.target.value)} placeholder='e.g. Asthma, Sickle cell, None' className={inputCls} /></div>
                 <div><label className={labelCls}>Allergies</label><input value={allergies} onChange={e=>setAllergies(e.target.value)} placeholder='e.g. Beans, Dust, None' className={inputCls} /></div>
@@ -196,12 +196,12 @@ export default function Contact(){
                 <span>I confirm the information above is true. I understand the school will contact me on WhatsApp for interview & fees.</span>
               </label>
 
-              <PopIn><button onClick={handleSend} className='w-full mt-4 bg-[#25D366] text-white py-4 rounded-full font-black text-[14px] hover:scale-[1.01] transition'>Send Application Via WhatsApp →</button></PopIn>
+              <PopIn><button onClick={handleSend} className='w-full mt-4 bg-[#D28BB6] text-white py-4 rounded-full font-black text-[14px] hover:scale-[1.01] transition'>Send Application Via WhatsApp →</button></PopIn>
               <p className='text-[11px] text-gray-400 text-center mt-2'>Replace 256000000000 in code with real school WhatsApp number before going live.</p>
 
               <div className='mt-4 grid grid-cols-2 gap-3 text-center text-[12px] font-bold'>
-                <Link href='/boarding' className='bg-purple-50 py-3 rounded-full'>Boarding Info →</Link>
-                <Link href='/academics' className='bg-yellow-50 py-3 rounded-full'>Academics →</Link>
+                <Link href='/boarding' className='bg-[#D28BB6]/10 py-3 rounded-full'>Boarding Info →</Link>
+                <Link href='/academics' className='bg-[#D28BB6]/10 py-3 rounded-full'>Academics →</Link>
               </div>
             </div>
           </div>
